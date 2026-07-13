@@ -13,7 +13,7 @@ const defaultVehicle = {
   movements: []
 };
 
-const FUEL_OPTIONS = ['Gasolina', 'Diésel', 'Eléctrico', 'Híbrido', 'GLP'];
+const FUEL_OPTIONS = ['Gasolina', 'Diésel', 'Eléctrico', 'Híbrido', 'Gasolina y Gas', 'Gasolina y GLP', 'GLP'];
 
 const VehicleForm = ({ onSave, selectedVehicle }) => {
   const [vehicle, setVehicle] = useState(defaultVehicle);
