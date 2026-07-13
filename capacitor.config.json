@@ -1,0 +1,11 @@
+{
+  "appId": "com.garagepro.app",
+  "appName": "Garage Pro",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_notify"
+    }
+  }
+}
